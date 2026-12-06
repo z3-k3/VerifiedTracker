@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verified Tracker</title>
+  <meta name="description" content="Live registry of Roblox accounts holding the verified badge.">
+  <link rel="icon" type="image/png" href="badge.png">
+  <meta name="theme-color" content="#1e1e1e">
+  <meta property="og:title" content="Verified Tracker">
+  <meta property="og:description" content="Live registry of Roblox accounts holding the verified badge.">
+  <meta property="og:image" content="/badge.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <h1>Verified Tracker</h1>
+      <p class="lede">Roblox accounts that hold the verified badge right now.</p>
+      <p class="countline">
+        <span id="stat-tracked">0</span>
+        <img class="count-badge" src="badge.png" width="18" height="18" alt="">
+      </p>
+    </header>
+
+    <main>
+      <section class="panel registry" aria-labelledby="list-title">
+        <h2 id="list-title">Registry</h2>
+        <input type="search" id="search" placeholder="Search by username or display name" autocomplete="off">
+        <ul class="people" id="rows"></ul>
+        <p class="empty" id="empty" hidden>No accounts match.</p>
+        <button type="button" class="more" id="more" hidden>Show more</button>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>Not affiliated with Roblox</span>
+      <a href="https://zeke.locker">zeke.locker</a>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

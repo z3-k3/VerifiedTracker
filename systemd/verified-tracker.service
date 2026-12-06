@@ -1,0 +1,21 @@
+[Unit]
+Description=Verified Tracker API + worker
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/VerifiedTracker/server
+Environment=VT_DATA=/var/lib/verified-tracker
+Environment=VT_HOST=127.0.0.1
+Environment=VT_PORT=8792
+ExecStart=/usr/bin/python3 /opt/VerifiedTracker/server/main.py
+Restart=always
+RestartSec=3
+Nice=10
+MemoryMax=350M
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target
