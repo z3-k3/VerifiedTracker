@@ -13,7 +13,7 @@ A small static frontend plus a Python service that:
 - finds new accounts via group members and friends of known verified users
 - proxies avatar headshots for the page
 
-No third-party Python packages — stdlib only.
+No third-party Python packages; stdlib only.
 
 ## Repo layout
 
